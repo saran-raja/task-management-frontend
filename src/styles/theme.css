@@ -1,0 +1,229 @@
+/* Global theme styles */
+:root {
+  --primary-color: #1890ff;
+  --success-color: #52c41a;
+  --warning-color: #faad14;
+  --error-color: #ff4d4f;
+  --info-color: #1890ff;
+  
+  /* Light theme variables */
+  --bg-color: #ffffff;
+  --bg-secondary: #f0f2f5;
+  --bg-tertiary: #fafafa;
+  --text-primary: #000000d9;
+  --text-secondary: #00000073;
+  --text-tertiary: #00000040;
+  --border-color: #d9d9d9;
+  --border-secondary: #f0f0f0;
+  --shadow-color: rgba(0, 0, 0, 0.15);
+  --hover-bg: #f5f5f5;
+}
+
+[data-theme='dark'] {
+  /* Dark theme variables */
+  --bg-color: #1f1f1f;
+  --bg-secondary: #141414;
+  --bg-tertiary: #262626;
+  --text-primary: #ffffff;
+  --text-secondary: #bfbfbf;
+  --text-tertiary: #8c8c8c;
+  --border-color: #434343;
+  --border-secondary: #303030;
+  --shadow-color: rgba(0, 0, 0, 0.45);
+  --hover-bg: #262626;
+}
+
+/* Body theme classes */
+.light-theme {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.dark-theme {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+/* Custom component styles that work with both themes */
+.theme-card {
+  background-color: var(--bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  box-shadow: 0 2px 8px var(--shadow-color);
+}
+
+.theme-card:hover {
+  background-color: var(--hover-bg);
+}
+
+.theme-text-primary {
+  color: var(--text-primary);
+}
+
+.theme-text-secondary {
+  color: var(--text-secondary);
+}
+
+.theme-text-tertiary {
+  color: var(--text-tertiary);
+}
+
+.theme-border {
+  border-color: var(--border-color);
+}
+
+.theme-bg-primary {
+  background-color: var(--bg-color);
+}
+
+.theme-bg-secondary {
+  background-color: var(--bg-secondary);
+}
+
+/* Dark mode specific overrides for custom components */
+[data-theme='dark'] .ant-layout {
+  background: var(--bg-secondary) !important;
+}
+
+[data-theme='dark'] .ant-layout-header {
+  background: #001529 !important;
+}
+
+[data-theme='dark'] .ant-layout-sider {
+  background: #001529 !important;
+}
+
+[data-theme='dark'] .ant-menu-dark {
+  background: #001529 !important;
+}
+
+[data-theme='dark'] .ant-card {
+  background: var(--bg-color) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme='dark'] .ant-table {
+  background: var(--bg-color) !important;
+}
+
+[data-theme='dark'] .ant-table-thead > tr > th {
+  background: var(--bg-tertiary) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme='dark'] .ant-table-tbody > tr > td {
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme='dark'] .ant-table-tbody > tr:hover > td {
+  background: var(--hover-bg) !important;
+}
+
+[data-theme='dark'] .ant-modal-content {
+  background: var(--bg-color) !important;
+}
+
+[data-theme='dark'] .ant-modal-header {
+  background: var(--bg-color) !important;
+  border-color: var(--border-color) !important;
+}
+
+[data-theme='dark'] .ant-drawer-content {
+  background: var(--bg-color) !important;
+}
+
+[data-theme='dark'] .ant-drawer-header {
+  background: var(--bg-color) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Form components in dark mode */
+[data-theme='dark'] .ant-input {
+  background: var(--bg-tertiary) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme='dark'] .ant-input:hover {
+  border-color: var(--primary-color) !important;
+}
+
+[data-theme='dark'] .ant-input:focus {
+  border-color: var(--primary-color) !important;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2) !important;
+}
+
+[data-theme='dark'] .ant-select-selector {
+  background: var(--bg-tertiary) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme='dark'] .ant-select-dropdown {
+  background: var(--bg-color) !important;
+}
+
+[data-theme='dark'] .ant-select-item {
+  color: var(--text-primary) !important;
+}
+
+[data-theme='dark'] .ant-select-item:hover {
+  background: var(--hover-bg) !important;
+}
+
+/* Notification styles */
+[data-theme='dark'] .ant-notification {
+  background: var(--bg-color) !important;
+}
+
+[data-theme='dark'] .ant-notification-notice {
+  background: var(--bg-color) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+/* Badge and Tag styles */
+[data-theme='dark'] .ant-tag {
+  background: var(--bg-tertiary) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+[data-theme='dark'] .ant-badge-count {
+  background: var(--primary-color) !important;
+}
+
+/* Scrollbar styles for dark mode */
+[data-theme='dark'] ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+[data-theme='dark'] ::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+[data-theme='dark'] ::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+[data-theme='dark'] ::-webkit-scrollbar-thumb:hover {
+  background: var(--text-tertiary);
+}
+
+/* Transitions for smooth theme switching */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Custom loading spinner for dark mode */
+[data-theme='dark'] .ant-spin-dot-item {
+  background-color: var(--primary-color) !important;
+}
+
+/* Custom empty state for dark mode */
+[data-theme='dark'] .ant-empty-description {
+  color: var(--text-secondary) !important;
+}
